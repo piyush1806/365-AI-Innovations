@@ -1,0 +1,8 @@
+services:
+  citegate:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      # Optional; omit for offline deterministic mode.
+      CITEGATE_JUDGE_API_KEY: ${CITEGATE_JUDGE_API_KEY:-}
+      CITEGATE_JUDGE_MODEL: ${CITEGATE_JUDGE_MODEL:-gpt-4o-mini}

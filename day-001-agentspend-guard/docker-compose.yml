@@ -1,0 +1,7 @@
+services:
+  agentspend-guard:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      AGENTSPEND_MAX_COST: "${AGENTSPEND_MAX_COST:-5.00}"
+      AGENTSPEND_MAX_TOKENS: "${AGENTSPEND_MAX_TOKENS:-200000}"

@@ -1,0 +1,6 @@
+{
+  "answer": "Revenue grew 12% in 2025 [c1]. Profit margins doubled to 30% last year [c1]. The CEO announced a merger yesterday.",
+  "chunks": [
+    {"id": "c1", "text": "Revenue grew 12% in 2025. Profit margins improved slightly to 14%.", "source": "annual-report"}
+  ]
+}

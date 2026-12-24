@@ -1,0 +1,16 @@
+# 365 AI Innovations — One Working Project a Day
+
+Building one meaningful, working, productizable AI solution every day toward 365 innovations: research → architect → code → test → publish. Each project is repo-ready with tests, docs, Docker and an offline demo. No fabricated test results.
+
+## Projects
+
+| Day | Date | Project | What it does |
+|---|---|---|---|
+| 1 | 2026-12-23 | [AgentSpend Guard](day-001-agentspend-guard/) | Pre-dispatch budget reservations for AI agents — reserve estimated cost, dispatch only if it fits one shared pool (parent + children + paid tools), commit actuals / release on error. 11 tests passed. |
+| 2 | 2026-12-24 | [CiteGate](day-002-citegate/) | Runtime citation verification for RAG answers — checks every factual sentence against the chunks it actually cites, returns pass/warn/block plus a repaired answer. 29 tests + 3 doctests passed. |
+
+## Layout
+
+Each `day-XXX-<slug>/` folder is a self-contained project: README, `docs/architecture.md`, source, tests, examples, `pyproject.toml`, `.env.example`, Dockerfile and MIT licence. Start with that project's README.
+
+Author: Piyush Saluja ([@piyush1806](https://github.com/piyush1806))
