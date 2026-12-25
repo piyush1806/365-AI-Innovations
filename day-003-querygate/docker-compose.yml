@@ -1,0 +1,9 @@
+services:
+  querygate:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      # Optional LLM-polished explanations; decision never depends on it.
+      QUERYGATE_LLM: "${QUERYGATE_LLM:-0}"
+      OPENAI_API_KEY: "${OPENAI_API_KEY:-}"

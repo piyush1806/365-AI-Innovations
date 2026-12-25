@@ -8,6 +8,7 @@ Building one meaningful, working, productizable AI solution every day toward 365
 |---|---|---|---|
 | 1 | 2026-12-23 | [AgentSpend Guard](day-001-agentspend-guard/) | Pre-dispatch budget reservations for AI agents — reserve estimated cost, dispatch only if it fits one shared pool (parent + children + paid tools), commit actuals / release on error. 11 tests passed. |
 | 2 | 2026-12-24 | [CiteGate](day-002-citegate/) | Runtime citation verification for RAG answers — checks every factual sentence against the chunks it actually cites, returns pass/warn/block plus a repaired answer. 29 tests + 3 doctests passed. |
+| 3 | 2026-12-25 | [QueryGate](day-003-querygate/) | Pre-execution guardrail for data-agent / text-to-SQL — policy, tenant/PII checks, join fan-out (multiplicity) detection and cost estimation before SQL touches the database, with a safe LIMIT rewrite. 45 tests passed. |
 
 ## Layout
 
