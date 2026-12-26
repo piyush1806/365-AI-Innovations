@@ -10,6 +10,8 @@ Building one meaningful, working, productizable AI solution every day toward 365
 | 2 | 2026-12-24 | [CiteGate](day-002-citegate/) | Runtime citation verification for RAG answers — checks every factual sentence against the chunks it actually cites, returns pass/warn/block plus a repaired answer. 29 tests + 3 doctests passed. |
 | 3 | 2026-12-25 | [QueryGate](day-003-querygate/) | Pre-execution guardrail for data-agent / text-to-SQL — policy, tenant/PII checks, join fan-out (multiplicity) detection and cost estimation before SQL touches the database, with a safe LIMIT rewrite. 45 tests passed. |
 
+| 4 | 2026-12-26 | [ReelCut](day-004-reelcut/) | Local-first talking-head reel editor — filler/silence cut + animated word-by-word captions + 9:16 reframe in one command, Hindi/Hinglish aware. Free alternative to Descript/Submagic/CapCut Pro; no uploads, no credits. 35 tests passed incl. real FFmpeg render. |
+
 ## Layout
 
 Each `day-XXX-<slug>/` folder is a self-contained project: README, `docs/architecture.md`, source, tests, examples, `pyproject.toml`, `.env.example`, Dockerfile and MIT licence. Start with that project's README.

@@ -1,0 +1,6 @@
+services:
+  reelcut:
+    build: .
+    volumes:
+      - ./:/work
+    # docker compose run --rm reelcut edit /work/talk.mp4 --transcript /work/words.json -o /work/reel.mp4
