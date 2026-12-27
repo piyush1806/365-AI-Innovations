@@ -11,6 +11,7 @@ Building one meaningful, working, productizable AI solution every day toward 365
 | 3 | 2026-12-25 | [QueryGate](day-003-querygate/) | Pre-execution guardrail for data-agent / text-to-SQL — policy, tenant/PII checks, join fan-out (multiplicity) detection and cost estimation before SQL touches the database, with a safe LIMIT rewrite. 45 tests passed. |
 
 | 4 | 2026-12-26 | [ReelCut](day-004-reelcut/) | Local-first talking-head reel editor — filler/silence cut + animated word-by-word captions + 9:16 reframe in one command, Hindi/Hinglish aware. Free alternative to Descript/Submagic/CapCut Pro; no uploads, no credits. 35 tests passed incl. real FFmpeg render. |
+| 5 | 2026-12-27 | [ClearTake](day-005-cleartake/) | Local voice cleanup + platform loudness — diagnose, strength-blended denoise, -14/-16 LUFS presets, video-in/video-out and batch. Free alternative to Adobe Podcast Enhance; no uploads, no credits. 14 tests passed incl. real FFmpeg MP4 remux. |
 
 ## Layout
 

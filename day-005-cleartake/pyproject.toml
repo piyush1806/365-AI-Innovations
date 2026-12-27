@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "cleartake"
+version = "0.1.0"
+description = "Local voice cleanup + platform loudness matching. No upload, no credits."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["numpy>=1.24"]
+[project.optional-dependencies]
+api = ["fastapi>=0.110", "uvicorn>=0.29", "python-multipart>=0.0.9"]
+[project.scripts]
+cleartake = "cleartake.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
