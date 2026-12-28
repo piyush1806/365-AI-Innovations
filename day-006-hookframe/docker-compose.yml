@@ -1,0 +1,6 @@
+services:
+  hookframe:
+    build: .
+    volumes:
+      - ./data:/data
+    command: ["build", "/data/clip.mp4", "--transcript", "/data/transcript.txt", "--out", "/data/hookframe-out"]

@@ -12,6 +12,7 @@ Building one meaningful, working, productizable AI solution every day toward 365
 
 | 4 | 2026-12-26 | [ReelCut](day-004-reelcut/) | Local-first talking-head reel editor — filler/silence cut + animated word-by-word captions + 9:16 reframe in one command, Hindi/Hinglish aware. Free alternative to Descript/Submagic/CapCut Pro; no uploads, no credits. 35 tests passed incl. real FFmpeg render. |
 | 5 | 2026-12-27 | [ClearTake](day-005-cleartake/) | Local voice cleanup + platform loudness — diagnose, strength-blended denoise, -14/-16 LUFS presets, video-in/video-out and batch. Free alternative to Adobe Podcast Enhance; no uploads, no credits. 14 tests passed incl. real FFmpeg MP4 remux. |
+| 6 | 2026-12-28 | [HookFrame](day-006-hookframe/) | Real-frame thumbnails — scored frames from your own video + hooks mined from the transcript (Hindi/Hinglish aware, title-duplication penalised) + 3 audited A/B variants and a 9:16 cover. No synthetic face, no credits. 10 tests passed incl. real FFmpeg video path. |
 
 ## Layout
 
