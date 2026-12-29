@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:03,000
+yeh galti sab karte hain, dekho kyun
+
+2
+00:00:03,000 --> 00:00:10,000
+toh matlab basically hum log generally yeh cheez dekhte hain
+
+3
+00:00:11,400 --> 00:00:14,000
+sirf 3 steps mein result milega

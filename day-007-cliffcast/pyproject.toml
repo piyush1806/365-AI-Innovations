@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "cliffcast"
+version = "0.1.0"
+description = "Learn your own retention cliffs from your exports; audit the next draft before you post. Local, no credits."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+[project.optional-dependencies]
+api = ["fastapi>=0.110", "uvicorn>=0.29"]
+[project.scripts]
+cliffcast = "cliffcast.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
