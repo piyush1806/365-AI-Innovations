@@ -1,0 +1,7 @@
+services:
+  calledit:
+    build: .
+    ports: ["8000:8000"]
+    volumes: ["calledit-data:/data"]
+volumes:
+  calledit-data:
