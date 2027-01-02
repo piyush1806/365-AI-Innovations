@@ -1,0 +1,9 @@
+services:
+  taskpassport:
+    build: .
+    ports:
+      - "8011:8011"
+    environment:
+      # Provide a real secret via your shell or a .env file (not committed).
+      TASKPASSPORT_SECRET: "${TASKPASSPORT_SECRET:?set TASKPASSPORT_SECRET}"
+      TASKPASSPORT_INSPECTOR: "offline"
